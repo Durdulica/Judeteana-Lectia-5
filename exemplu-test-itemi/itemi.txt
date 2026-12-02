@@ -1,0 +1,16 @@
+1*Care este capitala Italiei? (fara diacritice)*****Roma
+1*Cum se numeste cel mai lung rau din Romania? (fara diacritice)*****Dunarea
+1*In ce tara se afla orasul Salzburg? (fara diacritice)*****Austria
+1*Cum se numeste cel mai inalt varf din Romania? (fara diacritice)*****Moldoveanu
+2*Care este capitala Portugaliei?*Porto*Lisabona*Madrid*Faro*2
+2*In ce mare se varsa Dunarea?*Marea Neagra*Marea Adriatica*Marea Baltica*Marea Egee*1
+2*Care munti despart Europa de Asia?*Alpii*Pirineii*Uralii*Carpatii*3
+2*Care este cel mai mare lac din Romania?*Razim*Sinoie*Techirghiol*Brates*1
+3*Care dintre orase sunt capitale?*Cluj-Napoca*Viena*Sofia*Brasov*23
+3*Care dintre ape sunt rauri din Romania?*Mures*Olt*Nil*Rin*12
+3*Care dintre munti se afla in Romania?*Retezat*Himalaya*Fagaras*Anzi*13
+3*Care dintre tari au iesire la Marea Neagra?*Ungaria*Bulgaria*Austria*Turcia*24
+4*Rinul curge prin Germania.*****1
+4*Muntele Olimp se afla in Spania.*****0
+4*Capitala Poloniei este Varsovia.*****1
+4*Raul Tisa se varsa direct in Marea Neagra.*****0
